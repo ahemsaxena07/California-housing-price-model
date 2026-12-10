@@ -18,8 +18,8 @@ Python, NumPy, pandas, SciPy, scikit-learn, Matplotlib, Jupyter
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/ahemsaxena07/California-housing-price-model.git
+cd California-housing-price-model
 conda create -n ml -c conda-forge python=3.12 numpy pandas scipy scikit-learn matplotlib jupyter
 conda activate ml
 jupyter notebook
